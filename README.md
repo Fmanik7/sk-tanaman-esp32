@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # my_iot_app
 
 A new Flutter project.
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# sk-tanaman-esp32
+>>>>>>> f245dcf119e9279a4220c172427b88d85fbb3563
